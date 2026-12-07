@@ -56,9 +56,11 @@ if($MyRules){
     $clashDirect = Get-Content .\Direct
     $clashProxy = Get-Content .\Proxy
     $clashSpecialProxy = Get-Content .\SpecialProxy
+    $clashHK = Get-Content .\HK.yaml
     Write-LoonRules -Path .\Direct_Loon -ClashRuleSet $clashDirect
     Write-LoonRules -Path .\Proxy_Loon -ClashRuleSet $clashProxy
     Write-LoonRules -Path .\SpecialProxy_Loon -ClashRuleSet $clashSpecialProxy
+    Write-LoonRules -Path .\HK_Loon -ClashRuleSet $clashHK
 }
 git add .
 git commit -m "update loon rules"
